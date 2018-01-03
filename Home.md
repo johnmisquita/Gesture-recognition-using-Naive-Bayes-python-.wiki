@@ -4,3 +4,5 @@ background is blacked out and only the feature you are interested in is white, t
 
 than use the mixer file to mix the images and pickle them, then use the NB classifier on the images and finally us the predictor on the images to predict the images, use the buttons for the different colour panels, the Naive bayes classifier had a 60 % accuracy on the image data set that is collected, there are 225 images in each class and 3 classes
 
+![feature_selection](https://github.com/johnmisquita/Gesture-recognition-using-Naive-Bayes-python-/blob/master/select_feature.png)
+
